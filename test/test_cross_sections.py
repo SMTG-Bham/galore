@@ -76,6 +76,16 @@ class test_yeh_data(unittest.TestCase):
         H_cs = get_cross_sections_yeh('alka')['H']
         self.assertIsNone(H_cs['f'])
 
+        # Valence orbitals, not the core levels Li 1s, Ga 3p and In 4p
+        cs = get_cross_sections_yeh('alka')
+        self.assertAlmostEqual(cs['Li']['s'], 1.0e-5)
+        self.assertAlmostEqual(cs['Ga']['p'], 2.4e-4)
+        self.assertAlmostEqual(cs['In']['p'], 2.7e-4)
+
+        # Ir 5d and 4f
+        self.assertAlmostEqual(cs['Ir']['d'], 0.016 / 7)
+        self.assertAlmostEqual(cs['Ir']['f'], 0.2043 / 14)
+
     def test_ups_yeh(self):
         """Check He(II) data from Yeh/Lindau"""
         Pr_cs = get_cross_sections_yeh('He2')['Pr']

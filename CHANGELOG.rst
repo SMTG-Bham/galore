@@ -8,6 +8,8 @@ Versioning <http://semver.org/>`__. The changelog format is inspired by
 `Unreleased <https://github.com/smtg-bham/galore/compare/0.10.0...HEAD>`__
 --------------------------------------------------------------------------
 
+- Fix Al k-alpha cross-sections of Li s, Ga p and In p (were core levels) and Ir d and f (were swapped)
+
 `[0.10.0] <https://github.com/smtg-bham/galore/compare/0.9.2...0.10.0>`__
 ---------------------------------------------------------------------------
 Maintenance updates: this will be the last release for Python 3.9 and 3.10
